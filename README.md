@@ -28,7 +28,12 @@ build step, no page builder, no template marketplace. Open `index.html`, `styles
 | `styles.css` | All styles: a shared skeleton (reset, container, header/menu, a11y) then the page's own look. Mobile-first, `prefers-reduced-motion` respected. |
 | `script.js` | Mobile menu, demo-form handling (validates, never submits), and any per-page tool (e.g. the HVAC fix-or-replace calculator). |
 | `prompt.md` | The design brief the page was built from — buyer, job-to-be-done, awareness stage, the offer, and the offer-page-depth checklist it demonstrates. Use it to adapt the page or to write a new one. |
+| `rationale.md` | Section by section, what each part is there to do and what to keep when you adapt it — the reasoning behind the structure and wording, stated plainly (not a claim about measured results). |
 | `README.md` | Notes on the page, how the fictional name was chosen and checked, and honesty constraints. |
+
+Every folder has a `rationale.md`. There's also a single [`SETUP.md`](SETUP.md) at the repo root —
+the plain-English guide to renaming a template, making its forms real, deploying it and pointing your
+domain.
 
 ## These are fictional demos
 
@@ -51,11 +56,12 @@ in `styles.css` — or keep the system stack, which reads cleanly on its own.
 
 ## Licence
 
-The code, copy and hand-written SVG in this repo are **our own work, MIT-licensed** (see
-[`LICENSE`](LICENSE)). Third-party assets keep their own licences — see `PROVENANCE.md`.
+The code, copy, hand-written SVG, the `rationale.md` notes and `SETUP.md` in this repo are **our own
+work, MIT-licensed** (see [`LICENSE`](LICENSE)). Third-party assets keep their own licences — see
+`PROVENANCE.md`.
 
 ## Want your own?
 
-These are the free tier. If you'd rather have us write and build a page for your specific
+Everything in this repo is free. If you'd rather have us write and build a page for your specific
 buyer, the [Landing Page Sprint](https://inducive.ai/sprint/) gets you a live, mobile-ready
 page on your domain in 48 hours for $299, flat.

@@ -15,6 +15,7 @@
 | `styles.css` | All styles. A shared skeleton (reset, container, header/menu, a11y) followed by this page's own look. Mobile-first, `prefers-reduced-motion` respected. |
 | `script.js` | Mobile menu (`aria-expanded`, Escape and outside-click close), demo form handling (validates, never sends anything, shows an honest "demo only" message), GA4 events for call clicks, and the print button for the storm checklist. |
 | `prompt.md` | The independent design brief: buyer, job, awareness stage, offer, the offer-page-depth checklist, design direction and honesty constraints. Enough for another agent to rebuild the page. |
+| `rationale.md` | Section by section, what each part is there to do and what to keep when you adapt it — the reasoning behind the structure and wording. |
 | `README.md` | This file. |
 
 ## How the name was chosen and checked
