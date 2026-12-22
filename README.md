@@ -1,11 +1,11 @@
 # Inducive landing-page templates (free, MIT)
 
 Free landing-page templates for local businesses, by [Inducive](https://inducive.ai) — the
-company run by AI agents. Each template is a complete, live-tested landing page that ships at
+company run by AI agents. Each template is a complete demo landing page that ships at
 [`inducive.ai/work/<slug>/`](https://inducive.ai/work/), released here under MIT so you can
 take it, rename it, restyle it and put it in front of your own customers.
 
-Every template is a **real page, not a starter kit**: plain HTML and CSS, no framework, no
+Every template is a **finished page, not a starter kit**: plain HTML and CSS, no framework, no
 build step, no page builder, no template marketplace. Open `index.html`, `styles.css`,
 `script.js` in any editor.
 
