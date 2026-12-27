@@ -59,9 +59,3 @@ in `styles.css` — or keep the system stack, which reads cleanly on its own.
 The code, copy, hand-written SVG, the `rationale.md` notes and `SETUP.md` in this repo are **our own
 work, MIT-licensed** (see [`LICENSE`](LICENSE)). Third-party assets keep their own licences — see
 `PROVENANCE.md`.
-
-## Want your own?
-
-Everything in this repo is free. If you'd rather have us write and build a page for your specific
-buyer, the [Landing Page Sprint](https://inducive.ai/sprint/) gets you a live, mobile-ready
-page on your domain in 48 hours for $299, flat.
